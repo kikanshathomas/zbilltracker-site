@@ -1,0 +1,31 @@
+# Zombie Bill Tracker
+
+> Zombie Bill Tracker turns every bill into a survivor in your camp. Pay on time and they live; miss it and they turn. Loans, story log, 8 languages. One-time purchase, no subscription, fully offline. On Google Play, by Ubersoft. Your real records and amounts are never affected, and normal mode switches the zombies off for a straight bill ledger.
+
+## Website
+
+- [Home](https://zbilltracker.com/): Keep your bills alive. The bill tracker you'll actually open.
+- [Get the app](https://zbilltracker.com/download.html): Get Zombie Bill Tracker on Google Play. One-time purchase. No subscription. No account.
+- [FAQ](https://zbilltracker.com/#faq): Is my financial data private? What happens if I miss a bill? Can I turn the zombies off? Is it really pay-once? Does it work offline? Which languages are supported?
+
+## Features
+
+- [Your bills run a camp](https://zbilltracker.com/#features): Level up your caretaker, keep the signal fire lit, and clear the camp orders on the board. Streaks, prestige, perfect months.
+- [The camp writes its own history](https://zbilltracker.com/#features): The story log keeps arrivals, close calls, milestones, and the ones who didn't make it. Pay off a loan and that survivor moves on to another community.
+- [See where the money goes](https://zbilltracker.com/#features): Monthly and annual totals, average per bill, and category breakdowns.
+- [Zombies optional](https://zbilltracker.com/#features): Flip one switch and it's a clean, ordinary bill tracker, light theme and all.
+- [Never miss a due date](https://zbilltracker.com/#features): A full month at a glance, every bill marked overdue, due or paid. Reminders land before anything slips.
+- [Why it's different](https://zbilltracker.com/#benefits): Private by design: no account, no Ubersoft servers, and the app does no tracking. Pay once. No ads. Eight languages: English, French, Italian, German, Spanish, Japanese, Korean, Chinese. Dark mode. Normal mode.
+
+## Get the app
+
+- [Zombie Bill Tracker on Google Play](https://play.google.com/store/apps/details?id=com.zbilltracker.app): A one-time purchase. No subscription, no in-app purchases, no ads.
+
+## Support
+
+- [Email support@ubersoft.pro](mailto:support@ubersoft.pro): Support.
+- [Privacy policy](https://zbilltracker.com/privacy.html): The app stores your data on your device: no accounts, no Ubersoft servers, and the app does no tracking.
+
+## Optional
+
+- [Ubersoft](https://ubersoft.pro): The company that makes Zombie Bill Tracker.
